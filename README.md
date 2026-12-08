@@ -21,8 +21,15 @@ Web版([RyosukeTakaoka/Phone](https://github.com/RyosukeTakaoka/Phone))と同じ
 
 必要なもの:**Xcode 16 以上**、Apple Developer アカウント
 
-1. このリポジトリを Mac にクローンして、`Hisohiso.xcodeproj` をダブルクリックで開く
-2. 初めて開くと WebRTC ライブラリ(`stasel/WebRTC`)を自動でダウンロードします。数分待ってください
+1. ターミナルで、クローンと WebRTC ライブラリのダウンロードをする(Xcode の自動ダウンロードが止まることがあるので、スクリプトで取ってきます)
+   ```bash
+   cd ~/Desktop
+   git clone https://github.com/RyosukeTakaoka/HisohisoPhone-iOS.git
+   cd HisohisoPhone-iOS
+   ./scripts/setup-webrtc.sh
+   open Hisohiso.xcodeproj
+   ```
+2. `setup-webrtc.sh` は WebRTC(stasel/WebRTC 158.0.0、約44MB)をダウンロードし、ファイルが壊れていないかチェックしてから `LocalPackages/WebRTC/` に置きます
 3. 左の一覧で一番上の「Hisohiso」→ TARGETS「Hisohiso」→「Signing & Capabilities」を開く
    - **Team**:自分のチームを選ぶ
    - **Bundle Identifier**:`com.ryosuketakaoka.hisohiso` のままで大丈夫です。「使えない」と言われたら、末尾を変えてください(例:`.hisohiso2`)

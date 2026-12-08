@@ -112,7 +112,7 @@
 			mainGroup = A10000000000000000000004;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				A10000000000000000000012 /* XCRemoteSwiftPackageReference "WebRTC" */,
+				A10000000000000000000015 /* XCLocalSwiftPackageReference "LocalPackages/WebRTC" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A10000000000000000000005 /* Products */;
@@ -276,22 +276,16 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		A10000000000000000000012 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/stasel/WebRTC";
-			requirement = {
-				kind = versionRange;
-				maximumVersion = 999.0.0;
-				minimumVersion = 120.0.0;
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000015 /* XCLocalSwiftPackageReference "LocalPackages/WebRTC" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = LocalPackages/WebRTC;
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		A10000000000000000000011 /* WebRTC */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A10000000000000000000012 /* XCRemoteSwiftPackageReference "WebRTC" */;
 			productName = WebRTC;
 		};
 /* End XCSwiftPackageProductDependency section */
